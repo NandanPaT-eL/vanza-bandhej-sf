@@ -169,7 +169,7 @@ export default async function ProductPage({ params }) {
                   )}
                 </div>
                 <p className="text-[11px] text-ink/50 tracking-wide">
-                  Inclusive of all taxes · Free insured express shipping
+                  Inclusive of all taxes · Free shipping
                 </p>
               </div>
 
@@ -194,21 +194,13 @@ export default async function ProductPage({ params }) {
                 <h3 className="text-[10px] tracking-widest2 uppercase font-semibold text-ink/70 mb-3">
                   Artisanal Craft Details
                 </h3>
-                <div className="grid grid-cols-2 gap-y-3 gap-x-4 text-[12px]">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-y-3 gap-x-4 text-[12px]">
                   <div>
                     <span className="block text-[10px] tracking-wider uppercase text-ink/40">
                       Craft Form
                     </span>
                     <span className="font-medium text-ink">
                       Rai Bandhej (Tie &amp; Dye)
-                    </span>
-                  </div>
-                  <div>
-                    <span className="block text-[10px] tracking-wider uppercase text-ink/40">
-                      Provenance
-                    </span>
-                    <span className="font-medium text-ink">
-                      Bhuj &amp; Mandvi, Gujarat
                     </span>
                   </div>
                   <div>

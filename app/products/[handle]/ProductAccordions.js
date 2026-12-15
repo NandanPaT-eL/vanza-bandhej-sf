@@ -45,11 +45,7 @@ export default function ProductAccordions({
               <span className="font-semibold text-ink">Category: </span>
               <span>{productType || "Handcrafted Bandhani Saree / Textile"}</span>
             </div>
-            <div>
-              <span className="font-semibold text-ink">Provenance: </span>
-              <span>Bhuj &amp; Mandvi, Kutch, Gujarat</span>
-            </div>
-            <div>
+            <div className="sm:col-span-2">
               <span className="font-semibold text-ink">Package Contains: </span>
               <span>1 Garment with Certificate of Handloom Authenticity</span>
             </div>

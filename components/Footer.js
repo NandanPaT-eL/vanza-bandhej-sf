@@ -93,7 +93,7 @@ export default function Footer() {
             Visit the store
           </h4>
           <p className="text-[13px] leading-relaxed">
-            C-4, Royal Invention,
+            G-4, Royal Invention,
             <br />
             Near Vrundavan Ground,
             <br />

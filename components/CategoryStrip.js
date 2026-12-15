@@ -33,7 +33,7 @@ const categories = [
 
 export default function CategoryStrip() {
   return (
-    <section className="py-12 md:py-16 bg-cream-dark border-t border-b border-ink/[0.08]">
+    <section className="py-12 md:py-16 bg-[#EEE1C4] border-t border-b border-ink/[0.08]">
       <div className="mx-auto max-w-7xl px-6">
         <div className="flex items-center justify-between mb-8">
           <span className="text-[11px] tracking-widest2 uppercase text-maroon">

@@ -103,13 +103,13 @@ export default function AddToCartButton({
       {/* ── Quantity Selector & Action Controls ── */}
       <div className="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
         {/* Quantity Stepper */}
-        <div className="flex items-center justify-between sm:justify-start border border-ink/20 rounded-sm bg-cream px-1 h-12 w-full sm:w-36 shrink-0">
+        <div className="flex items-center justify-between sm:justify-start border border-ink/20 rounded-sm bg-cream px-1 h-14 w-full sm:w-36 shrink-0">
           <button
             type="button"
             onClick={() => setQuantity((q) => Math.max(1, q - 1))}
             disabled={quantity <= 1 || !available}
             aria-label="Decrease quantity"
-            className="w-10 h-10 flex items-center justify-center text-ink/60 hover:text-ink hover:bg-ink/5 rounded-sm transition-colors disabled:opacity-30 disabled:hover:bg-transparent"
+            className="w-11 h-11 flex items-center justify-center text-ink/60 hover:text-ink hover:bg-ink/5 rounded-sm transition-colors disabled:opacity-30 disabled:hover:bg-transparent"
           >
             <span className="text-lg leading-none">−</span>
           </button>
@@ -121,7 +121,7 @@ export default function AddToCartButton({
             onClick={() => setQuantity((q) => q + 1)}
             disabled={!available}
             aria-label="Increase quantity"
-            className="w-10 h-10 flex items-center justify-center text-ink/60 hover:text-ink hover:bg-ink/5 rounded-sm transition-colors disabled:opacity-30 disabled:hover:bg-transparent"
+            className="w-11 h-11 flex items-center justify-center text-ink/60 hover:text-ink hover:bg-ink/5 rounded-sm transition-colors disabled:opacity-30 disabled:hover:bg-transparent"
           >
             <span className="text-lg leading-none">+</span>
           </button>
@@ -132,7 +132,7 @@ export default function AddToCartButton({
           type="button"
           onClick={handleAddToCart}
           disabled={loading || !available}
-          className={`flex-1 h-12 px-8 rounded-sm text-[11px] tracking-widest2 uppercase font-medium transition-all duration-300 flex items-center justify-center gap-2.5 shadow-sm active:scale-[0.99] ${
+          className={`w-full sm:w-auto sm:flex-1 h-14 min-h-[3.5rem] px-8 rounded-sm text-[11px] tracking-widest2 uppercase font-medium transition-all duration-300 flex items-center justify-center gap-2.5 shadow-sm active:scale-[0.99] ${
             !available
               ? "bg-ink/15 text-ink/40 cursor-not-allowed"
               : added
@@ -223,7 +223,7 @@ export default function AddToCartButton({
             type="button"
             onClick={handleAddToCart}
             disabled={loading || !available}
-            className={`px-6 py-2.5 rounded-sm text-[11px] tracking-widest2 uppercase font-medium shrink-0 transition-colors ${
+            className={`px-6 py-3.5 rounded-sm text-[11px] tracking-widest2 uppercase font-medium shrink-0 transition-colors ${
               !available
                 ? "bg-ink/15 text-ink/40"
                 : added

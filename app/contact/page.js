@@ -55,7 +55,7 @@ export default function ContactPage() {
               Store address
             </h2>
             <address className="not-italic text-[15px] leading-relaxed text-ink/70">
-              C-4, Royal Invention,
+              G-4, Royal Invention,
               <br />
               Near Vrundavan Ground,
               <br />
